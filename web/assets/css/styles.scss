@@ -3,9 +3,8 @@ layout: null
 excluded_in_search: true
 ---
 
-$site-color : {{ site.color }};
+$site-color: {{ site.color }};
 
-@import "../../_includes/css/main.scss";
-@import "../../_includes/css/palette.scss";
-@import "../../_includes/css/custom.scss";
-
+@use "../../_includes/css/main" with ($site-color: $site-color);
+@use "../../_includes/css/palette";
+@use "../../_includes/css/custom" with ($site-color: $site-color);
