@@ -1,9 +1,9 @@
 PATH
   remote: _plugins/jekyll-external-links
   specs:
-    jekyll-external-links (1.0.1)
+    jekyll-external-links (1.0.2)
       jekyll (~> 4.0)
-      nokogiri
+      nokogiri (~> 1.0)
 
 GEM
   remote: https://rubygems.org/

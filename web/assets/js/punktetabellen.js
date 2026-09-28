@@ -1,9 +1,11 @@
-$(document).ready(function () {
-    GetLatestReleaseInfo();  
-});  
+document.addEventListener('DOMContentLoaded', function () {
+    GetLatestReleaseInfo();
+});
 
 function GetLatestReleaseInfo() {
-  $.getJSON("https://api.github.com/repos/dennisfabri/DLRG-Punketabellen/releases").done(function (json) {
+  fetch("https://api.github.com/repos/dennisfabri/DLRG-Punketabellen/releases").then(function (response) {
+       return response.json();
+  }).then(function (json) {
        var release = json[0];
        var version = release.name;
        var publishedAt = new Date(release.published_at).toLocaleDateString(undefined);

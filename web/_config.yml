@@ -63,9 +63,6 @@ privacy: home/datenschutz.html
 # Link to a privacy policy in footer, uncomment and define if wanted
 impress: home/impressum.html
 
-# Link to the search page in footer, uncomment and define if wanted
-#search: suche.html
-
 # google-analytics: UA-XXXXXXXXXX
 # Image and (square) dimension for logo (don't start with /)
 # If commented, will use material hat theme
@@ -115,11 +112,6 @@ include:
   - .htaccess
   - node_modules/bootstrap/dist/js/bootstrap.bundle.min.js
   - node_modules/bootstrap/dist/js/bootstrap.bundle.min.js.map
-  - node_modules/jquery/dist/jquery.min.js
-  - node_modules/jquery/dist/jquery.min.js.map
-#  - node_modules/lunr/lunr.min.js
-#  - node_modules/lunr-languages/lunr.stemmer.support.js
-#  - node_modules/lunr-languages/lunr.de.js
   - node_modules/@fortawesome/fontawesome-free/css/fontawesome.min.css
   - node_modules/@fortawesome/fontawesome-free/css/solid.min.css
   - node_modules/@fortawesome/fontawesome-free/css/brands.min.css

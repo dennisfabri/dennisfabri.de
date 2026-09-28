@@ -1,12 +1,13 @@
 <script>
-var headers = ["h1", "h2", "h3", "h4"]
-var colors = ["{{site.color}}", "{{site.color}}", "{{site.color}}", "{{site.color}}"]
-
-$.each(headers, function(i, header){
-    var color = colors[i];
-    $(header).each(function () {
-        var href=$(this).attr("id");
-        $(this).append('<a class="headerlink" style="color:' + color + '" href="#' + href + '" title="Permanent link">¶</a>')
+document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('h1, h2, h3, h4').forEach(function (header) {
+        var link = document.createElement('a');
+        link.className = 'headerlink';
+        link.style.color = '{{ site.color }}';
+        link.href = '#' + header.id;
+        link.title = 'Permanent link';
+        link.textContent = '¶';
+        header.appendChild(link);
     });
-})
+});
 </script>

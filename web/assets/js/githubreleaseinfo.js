@@ -1,5 +1,7 @@
 function GetLatestReleaseInfo(url) {
-    $.getJSON(url).done(function (json) {
+    fetch(url).then(function (response) {
+        return response.json();
+    }).then(function (json) {
          var release = json[0];
          var version = release.name;
          var publishedAt = new Date(release.published_at).toLocaleDateString(undefined);

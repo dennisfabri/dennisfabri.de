@@ -13,7 +13,6 @@ web/_site
 web/_site-production
 web/_plugins/jekyll-external-links/
 web/assets/js/calculator.bundle.js
-web/assets/js/Chart.bundle.min.js
 web/pages/rettungssport/punkterechner.md
 
 /private/

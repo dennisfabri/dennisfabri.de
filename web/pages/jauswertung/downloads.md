@@ -35,13 +35,6 @@ permalink: /jauswertung/downloads.html
 Die jeweils aktuelle Version von JAuswertung kann auf [GitHub](https://github.com/dennisfabri/JAuswertung/) im Bereich
 [Releases](https://github.com/dennisfabri/JAuswertung/releases) heruntergeladen werden.
 
-<!-- markdownlint-disable MD033 -->
-<script language="javascript" type="text/javascript">
-$(document).ready(function () {
-});
-</script>
-<!-- markdownlint-enable MD033 -->
-
 ## Meldeunterlagen
 
 [Vorgefertigte Meldeunterlagen](/assets/Meldeunterlagen-20240224.zip) (Stand 24.02.2024)

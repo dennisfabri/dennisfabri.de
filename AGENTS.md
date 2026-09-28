@@ -156,7 +156,7 @@ Pages under `web/_docs/` are served at `/docs/:path`. They use the `page` layout
 - `build/` — all build output
 - `punkterechner/build/`, `punkterechner/node_modules/`
 - `web/.jekyll-cache/`, `web/.jekyll-metadata/`, `web/node_modules/`, `web/_site/`
-- `web/assets/js/calculator.bundle.js`, `web/assets/js/Chart.bundle.min.js`
+- `web/assets/js/calculator.bundle.js`
 - `web/pages/rettungssport/punkterechner.md`
 - `/private/`
 - `.ruby-version`
