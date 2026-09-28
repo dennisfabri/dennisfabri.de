@@ -31,6 +31,7 @@ phpurl: "https://www.dennisfabri.de"
 domain: "dennisfabri.de"
 
 lang: de_DE
+timezone: Europe/Berlin
 
 # Social (First three Required)
 repo: "https://github.com/dennisfabri/dennisfabri.de"
@@ -98,6 +99,8 @@ exclude:
   - Gemfile.lock
   - build-production.cmd
   - build-production.sh
+  - jekyll.sh
+  - jekyll.cmd
   - debug.log
   - assets/php
   - package.json

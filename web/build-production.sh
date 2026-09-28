@@ -1,13 +1,10 @@
 #!/bin/sh
-gem install jekyll bundler
-bundle install
+# Jekyll runs in Docker via jekyll.sh, no local Ruby needed.
+cd "$(dirname "$0")"
 
-bundle exec jekyll clean
-bundle exec jekyll clean -d ../build/www
-export JEKYLL_ENV=production
-bundle exec jekyll build -d ../build/www  --config _config.yml,_config_production.yml
-
-export JEKYLL_ENV=
-bundle exec jekyll clean
+./jekyll.sh clean
+./jekyll.sh clean -d ../build/www
+JEKYLL_ENV=production ./jekyll.sh build -d ../build/www --config _config.yml,_config_production.yml
+./jekyll.sh clean
 
 cp ../build/www/assets/favicons/favicon.ico ../build/www/favicon.ico

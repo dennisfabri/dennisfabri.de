@@ -7,14 +7,11 @@ if [ ! -d "web/_plugins/jekyll-external-links" ]; then
     cd ../..
 fi
 
-# Install Ruby gems for the Jekyll site
+# Jekyll runs in Docker (see web/jekyll.sh), so no local Ruby is needed
 cd web
-gem update --system
-gem install jekyll bundler
-bundler update --bundler
-bundle install
 npm install
 cd ..
+docker pull ruby:3.3
 
 # Install npm dependencies for the score calculator
 cd punkterechner

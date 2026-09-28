@@ -33,9 +33,10 @@ Static site built with Jekyll. Source files live here; the compiled output goes 
 - `_data/toc.yml` — sidebar table of contents
 - `_plugins/` — Jekyll plugins (external links)
 - `assets/` — CSS, JS, images, fonts, favicons
-- `Gemfile` — Ruby gem dependencies (Jekyll, plugins)
+- `Gemfile` — Ruby gem dependencies (Jekyll, plugins), installed inside Docker
+- `jekyll.sh` / `jekyll.cmd` — run any `jekyll` command inside the `ruby:3.3` Docker image
 - `package.json` — npm dependencies (Bootstrap 5, FontAwesome)
-- `build-production.sh` — runs `bundle exec jekyll build` with production config
+- `build-production.sh` — runs `./jekyll.sh build` with production config
 
 **Key generated files (do not edit manually):**
 - `web/assets/js/calculator.bundle.js` — compiled from `punkterechner/`
@@ -72,15 +73,15 @@ Currently contains: `ahrefs_*` verification file.
 
 ## Build
 
-### Ruby Version
+### Ruby / Docker
 
-The project uses **system Ruby** (3.3.x). Gems are installed into `web/vendor/bundle/` via the global bundler setting `BUNDLE_PATH: "vendor/bundle"` (set in `~/.bundle/config`). No rbenv or rvm required.
+Ruby is **not** installed on the host. Jekyll runs inside the official `ruby:3.3` Docker image via `web/jekyll.sh` (Linux) or `web/jekyll.cmd` (Windows), which mount the repository root and cache gems in `web/vendor/docker-gems/`. Requires Docker (rootless or classic). `_config.yml` pins `timezone: Europe/Berlin` because the container runs in UTC.
 
 ### Setup (once)
 
 ```sh
 # Linux
-./setup-linux.sh        # installs rbenv Ruby 3.4.1, Jekyll, Bundler, minify, typescript
+./setup-linux.sh        # npm deps, minify, typescript, pulls the ruby:3.3 Docker image
 
 # Windows
 setup-windows.cmd
@@ -91,7 +92,7 @@ setup-windows.cmd
 ```sh
 # Run Jekyll dev server (from web/)
 cd web
-bundle exec jekyll serve --config _config.yml,_config_development.yml
+./jekyll.sh serve --config _config.yml,_config_development.yml   # http://localhost:4000
 
 # Run punkterechner standalone (from punkterechner/)
 cd punkterechner
