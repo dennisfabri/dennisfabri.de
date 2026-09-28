@@ -15,7 +15,20 @@ Formel zur Punkteberechnung nicht darauf ausgelegt, einfach im Kopf ausgerechnet
 auf dieser Seite seit 2007 zu Beginn jeden Jahres aktuelle Punktetabellen für alle Alterklassen und Disziplinen.
 
 <!-- markdownlint-disable MD033 -->
-<div id='infobox-downloads'></div>
+<div id='infobox-downloads'>
+  <p>
+    Die Punktetabellen werden auf GitHub.com bereit gestellt.
+    Die aktuellen Downloads können hier angezeigt werden,
+    indem Sie auf "Downloads anzeigen" klicken.
+  </p>
+  <p>
+  <button onclick="GetLatestReleaseInfo()">Downloads anzeigen*</button>
+  </p>
+  <p>
+    * Es werden durch Ihren Browser Daten an <a href="https://github.com">GitHub</a> übertragen.
+    Mit der Benutzung des Buttons stimmen Sie dem zu.
+  </p>
+</div>
 <!-- markdownlint-enable MD033 -->
 
 Die [aktuellen Punktetabellen](https://github.com/dennisfabri/DLRG-Punketabellen/releases/latest) könnt ihr

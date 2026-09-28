@@ -1,7 +1,3 @@
-document.addEventListener('DOMContentLoaded', function () {
-    GetLatestReleaseInfo();
-});
-
 function GetLatestReleaseInfo() {
   fetch("https://api.github.com/repos/dennisfabri/DLRG-Punketabellen/releases").then(function (response) {
        return response.json();
