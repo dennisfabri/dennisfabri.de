@@ -1,5 +1,6 @@
 #!/bin/sh
 # Jekyll runs in Docker via jekyll.sh, no local Ruby needed.
+set -e
 cd "$(dirname "$0")"
 
 ./jekyll.sh clean

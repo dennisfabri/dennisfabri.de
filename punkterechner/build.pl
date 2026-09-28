@@ -15,7 +15,7 @@ copy("src/html/punkterechner.html","build/index.html") or die "Copy failed: $!";
 copy("node_modules/chart.js/dist/chart.umd.js","build") or die "Copy failed: $!";
 
 print "Compiling\n";
-system("npx tsc");
+system("npx tsc") == 0 or die "TypeScript compilation failed\n";
 
 print "Bundling\n";
 
