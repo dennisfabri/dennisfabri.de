@@ -3,7 +3,7 @@ rem Jekyll runs in Docker (see web\jekyll.cmd), so only Docker Desktop is needed
 cd web
 call npm install
 cd ..
-docker pull ruby:3.3
+docker pull ruby:4.0
 
 npm install -g minify
 npm install -g typescript

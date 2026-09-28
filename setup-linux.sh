@@ -11,7 +11,7 @@ fi
 cd web
 npm install
 cd ..
-docker pull ruby:3.3
+docker pull ruby:4.0
 
 # Install npm dependencies for the score calculator
 cd punkterechner

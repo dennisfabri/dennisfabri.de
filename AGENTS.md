@@ -34,7 +34,7 @@ Static site built with Jekyll. Source files live here; the compiled output goes 
 - `_plugins/` — Jekyll plugins (external links)
 - `assets/` — CSS, JS, images, fonts, favicons
 - `Gemfile` — Ruby gem dependencies (Jekyll, plugins), installed inside Docker
-- `jekyll.sh` / `jekyll.cmd` — run any `jekyll` command inside the `ruby:3.3` Docker image
+- `jekyll.sh` / `jekyll.cmd` — run any `jekyll` command inside the `ruby:4.0` Docker image
 - `package.json` — npm dependencies (Bootstrap 5, FontAwesome)
 - `build-production.sh` — runs `./jekyll.sh build` with production config
 
@@ -75,13 +75,13 @@ Currently contains: `ahrefs_*` verification file.
 
 ### Ruby / Docker
 
-Ruby is **not** installed on the host. Jekyll runs inside the official `ruby:3.3` Docker image via `web/jekyll.sh` (Linux) or `web/jekyll.cmd` (Windows), which mount the repository root and cache gems in `web/vendor/docker-gems/`. Requires Docker (rootless or classic). `_config.yml` pins `timezone: Europe/Berlin` because the container runs in UTC.
+Ruby is **not** installed on the host. Jekyll runs inside the official `ruby:4.0` Docker image via `web/jekyll.sh` (Linux) or `web/jekyll.cmd` (Windows), which mount the repository root and cache gems in `web/vendor/docker-gems/<image>/`. Requires Docker (rootless or classic). `_config.yml` pins `timezone: Europe/Berlin` because the container runs in UTC.
 
 ### Setup (once)
 
 ```sh
 # Linux
-./setup-linux.sh        # npm deps, minify, typescript, pulls the ruby:3.3 Docker image
+./setup-linux.sh        # npm deps, minify, typescript, pulls the ruby:4.0 Docker image
 
 # Windows
 setup-windows.cmd
