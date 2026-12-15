@@ -18,6 +18,8 @@
       url: "jauswertung/systemvoraussetzungen.html"
     - title: "AlphaServer"
       url: "jauswertung/alphaserver.html"
+    - title: "AlphaTiming"
+      url: "jauswertung/alphatiming.html"
 - title: "Anleitungen"
   url: "anleitungen.html"
   links:

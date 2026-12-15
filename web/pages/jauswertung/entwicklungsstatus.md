@@ -28,6 +28,6 @@ Sonstiges:
 
 - 
 
-**Ankündigung:** Das Programm AlphaServer zur Anbindung von Omega-Zeitmessanlagen wird durch die neue Software AlphaTimer
-abgelöst. AlphaTimer wird dabei ein eigenständiges Programm, die Bündelung von AlphaServer mit JAuswertung wird in Zukunft
-entfallen.
+**Ankündigung:** Das Programm AlphaServer zur Anbindung von Omega-Zeitmessanlagen wird Ende 2027 eingestellt.
+Ab 2027 wird mit JAuswertung der Nachfolger [AlphaTiming](/jauswertung/alphatiming.html) ausgeliefert.
+Weitere Informationen gibt es in der [Ankündigung](/2026/11-07-alphatiming.html).

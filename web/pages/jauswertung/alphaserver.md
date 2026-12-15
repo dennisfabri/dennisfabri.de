@@ -8,6 +8,10 @@ permalink: /jauswertung/alphaserver.html
 
 # AlphaServer
 
+**Hinweis:** AlphaServer wird Ende 2027 eingestellt. Ab 2027 wird mit JAuswertung der Nachfolger
+[AlphaTiming](/jauswertung/alphatiming.html) ausgeliefert. Weitere Informationen gibt es in der
+[Ankündigung](/2026/11-07-alphatiming.html).
+
 ## Beschreibung
 
 Alpha Server ist ein Programm zur Verbindung von PCs mit der Zeitmessanlage ARES21 der Firma Omega Timing. Die gemeldeten
