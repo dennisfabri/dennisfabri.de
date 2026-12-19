@@ -24,4 +24,3 @@ Die Anleitung von JAuswertung ist im Installationsprogramm enthalten, um auch of
 ## Notizen
 
 - [Qualifikation im Freigewässer](jauswertung/anleitungen/qualifikation-im-freiwasser.html)
-- [HTML-Vorlagen](jauswertung/anleitungen/html-vorlagen.html)
